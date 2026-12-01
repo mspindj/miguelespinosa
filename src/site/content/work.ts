@@ -440,6 +440,7 @@ export const projects: Project[] = [
     ],
     credits: "Visual design by Natalia Ayala and Paola Fonseca, UX design by Danny Jiménez, code libraries by Anthony Tamayo. My part was the direction. I replaced the placeholder copy in the sign-in and notification boards for this page.",
     record: { id: "DR-001", slug: "tp-design-system" },
+    links: [{ label: "Figma library (password sent with my application)", href: "https://www.figma.com/design/VTdeTjS5vRC6srRU61V940" }],
     media: [
       {
         src: tpCover,
