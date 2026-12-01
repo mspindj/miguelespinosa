@@ -21,6 +21,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/insights": "Insights",
   "/ai-design-os": "The AI Design Operating System",
   "/privacy": "Privacy Policy",
+  "/work": "Selected work",
 };
 
 function titleFor(pathname: string) {
