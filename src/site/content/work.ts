@@ -310,6 +310,7 @@ export const projects: Project[] = [
     record: { id: "DR-007", slug: "nowhere-traveler" },
     links: [
       { label: "djspin.co", href: "https://djspin.co/en" },
+      { label: "nowheretraveler.com", href: "https://www.nowheretraveler.com/en" },
       { label: "DR-006", href: "/case-study/djspin" },
     ],
     media: [
