@@ -25,6 +25,10 @@ import ntOptions from "@/assets/work/playground/nt-options.webp";
 import tpCover from "@/assets/work/tp/tp-cover.webp";
 import tpIllustrations from "@/assets/work/tp/tp-illustrations.webp";
 import tpColor from "@/assets/work/tp/tp-color.webp";
+import tpType from "@/assets/work/tp/tp-type.webp";
+import tpFields from "@/assets/work/tp/tp-fields.webp";
+import tpLogin from "@/assets/work/tp/tp-login.webp";
+import tpNotifications from "@/assets/work/tp/tp-notifications.webp";
 import tatiLanding from "@/assets/work/tati/tati-landing.webp";
 import tatiEditor from "@/assets/work/tati/tati-editor.webp";
 import tatiTranslate from "@/assets/work/tati/tati-translate.webp";
@@ -413,7 +417,6 @@ export const projects: Project[] = [
   },
   {
     slug: "tp-design-system",
-    hidden: true,
     years: "2022 – 2025",
     title: "TP Design System",
     org: "Teleperformance",
@@ -435,6 +438,7 @@ export const projects: Project[] = [
       { value: "−70%", label: "Duplicated component creation" },
       { value: "−40%", label: "Design-to-development handoff time, est. 2023–25" },
     ],
+    credits: "Visual design by Natalia Ayala and Paola Fonseca, UX design by Danny Jiménez, code libraries by Anthony Tamayo. My part was the direction. I replaced the placeholder copy in the sign-in and notification boards for this page.",
     record: { id: "DR-001", slug: "tp-design-system" },
     media: [
       {
@@ -463,6 +467,46 @@ export const projects: Project[] = [
         width: 2005,
         height: 3238,
         caption: "Color: one structure, three brand themes",
+        source: "archive",
+        span: "half",
+        tone: "paper",
+      },
+      {
+        src: tpLogin,
+        alt: "Sign-in screen for the TP identity platform in three states: empty with a cookie notice, filled, and the illustration alone.",
+        width: 2812,
+        height: 4768,
+        caption: "Single sign-in, built from the library",
+        source: "library",
+        span: "half",
+        tone: "paper",
+      },
+      {
+        src: tpType,
+        alt: "TP Sans type system: thirteen styles from Display XL to Label Bold, each with its size at five breakpoints from mobile to extra large.",
+        width: 3840,
+        height: 2426,
+        caption: "TP Sans: one type scale across five breakpoints",
+        source: "archive",
+        span: "wide",
+        tone: "paper",
+      },
+      {
+        src: tpFields,
+        alt: "Text field library: plain, labeled, disabled, error, success, dropdown, date, search and password fields, across three brand themes.",
+        width: 2800,
+        height: 3133,
+        caption: "Text fields and their states, in each brand theme",
+        source: "archive",
+        span: "half",
+        tone: "paper",
+      },
+      {
+        src: tpNotifications,
+        alt: "Ten variants of a shift swap notification card: unseen and seen, with and without a checkbox, hover, selected in each of the three brand themes, and delete.",
+        width: 1948,
+        height: 1701,
+        caption: "Notifications: ten states of one component",
         source: "archive",
         span: "half",
         tone: "paper",
