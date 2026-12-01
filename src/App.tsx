@@ -10,6 +10,7 @@ const About = lazy(() => import("./site/pages/AboutPage"));
 const Insights = lazy(() => import("./site/pages/InsightsPage"));
 const AIDesignOS = lazy(() => import("./site/pages/AIDesignOSPage"));
 const Privacy = lazy(() => import("./site/pages/PrivacyPage"));
+const Work = lazy(() => import("./site/pages/WorkPage"));
 const ROIExperienceArticle = lazy(() => import("./pages/articles/ROIExperienceArticle"));
 const AILeadershipParadoxArticle = lazy(() => import("./pages/articles/AILeadershipParadoxArticle"));
 const AuthorityGapArticle = lazy(() => import("./pages/articles/AuthorityGapArticle"));
@@ -49,6 +50,7 @@ const App = () => (
         <Route path="/about" element={<About />} />
         <Route path="/ai-design-os" element={<AIDesignOS />} />
         <Route path="/privacy" element={<Privacy />} />
+        <Route path="/work" element={<Work />} />
         <Route path="/insights" element={<Insights />} />
         <Route path="/insights/roi-of-experience" element={<ROIExperienceArticle />} />
         <Route path="/insights/ai-leadership-paradox" element={<AILeadershipParadoxArticle />} />

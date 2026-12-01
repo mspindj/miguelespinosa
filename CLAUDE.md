@@ -126,6 +126,14 @@ Cita del manifiesto, sin raya: *"Good AI products don't impress users. They reas
 - **QA visual**: el Browser pane se colgó con este proyecto; se verifica con Chrome headless (puppeteer de la caché del plugin impeccable, `--use-angle=swiftshader`) contra `dist/` servido estático o contra el preview de Vercel. La fluidez con GPU real la juzga Miguel.
 - **Merge a main**: el hook `git-branch-protect` bloquea `gh pr merge` en este Mac porque usa `timeout`, que no existe en macOS (pendiente de arreglo en `~/.claude`). Mientras tanto, Miguel mergea el PR desde GitHub.
 
+## /work, portafolio visual (Dic 2026, para Nubank Staff Designer)
+- Ruta `/work` sin enlace en el menú y sin indexar (meta `robots` en `WorkPage.tsx` y `X-Robots-Tag` en `vercel.json`). Datos en `src/site/content/work.ts`, imágenes en `src/assets/work/<slug>/` en WebP.
+- Excepción consciente a "sin artefactos": aquí sí hay pantallas. El sitio público y los Decision Records siguen igual.
+- Cada proyecto lleva su rol visible: **Designed and built** (Birdie, Tati, playground) o **Design direction** (TP, Lineru, BBVA: Miguel lidera desde 2016 y no se atribuye las pantallas). Cada figura dice su fuente: Production, Library composition, Archive o Exploration. Una composición de librería nunca se presenta como pantalla en producción.
+- Un proyecto solo se muestra si tiene imágenes (`readyProjects`): nunca sale un hueco ni un texto de relleno. Nubank descarta por lorem ipsum, enlaces rotos y assets de baja resolución: exportar a 2x.
+- Público de Birdie: "40 to 60+" en /work y en el caso general. DR-009 dice "over 55" a propósito, porque la auditoría de accesibilidad se centra en ese grupo (decisión de Miguel, 1 Dic 2026). No alinear.
+- TP: se muestra desde un duplicado del Figma, sin "Flamingo" y sin las páginas con lorem ipsum (decisión de Miguel, opción A). El Figma de Birdie vive en el equipo Maito (`TrnWi4J9un74Ck1VrTJ1Nx`) y se documentó en Dic 2026 desde el código de Sep 2026.
+
 ## CV — Estado (05 Ago 2026)
 - Fuente: `~/Documents/MEC/CV_MiguelEspinosa_2026_ATS_ENG_v3.docx` (path varía por máquina: `nowheretraveler` o `maitoagency`, no asumir cuál sin verificar)
 - PDF público en repo: `public/CV_MiguelEspinosa_2026_ATS_ENG_v3.pdf` (link en /about, actualizado en ambos lugares: `About.tsx` y `ExperienceSection.tsx`)
