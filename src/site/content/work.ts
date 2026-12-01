@@ -123,7 +123,7 @@ export const projects: Project[] = [
     ],
     credits: "Design system documented in Figma in Dec 2026 from the code that shipped in Sep 2026.",
     record: { id: "DR-004", slug: "birdie-club" },
-    links: [{ label: "Figma library", href: "https://www.figma.com/design/TrnWi4J9un74Ck1VrTJ1Nx" }],
+    links: [{ label: "Figma library (password sent with my application)", href: "https://www.figma.com/design/TrnWi4J9un74Ck1VrTJ1Nx" }],
     media: [
       {
         src: bdsAppA,
