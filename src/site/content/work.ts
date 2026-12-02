@@ -4,6 +4,8 @@
 // the CV; nothing here is new. No em dashes.
 
 import bdsAppA from "@/assets/work/birdie/app-trio-a.webp";
+import swingFlow from "@/assets/work/birdie/swing-flow.mp4";
+import swingFlowPoster from "@/assets/work/birdie/swing-flow-poster.webp";
 import bdsAppB from "@/assets/work/birdie/app-trio-b.webp";
 import bdsCover from "@/assets/work/birdie/ds-cover.webp";
 import bdsColorDark from "@/assets/work/birdie/ds-color-dark.webp";
@@ -136,6 +138,17 @@ export const projects: Project[] = [
         width: 2489,
         height: 1733,
         caption: "Home, analysis result and an open checkpoint. The live app on iPhone, Dec 2026",
+        source: "production",
+        span: "wide",
+        tone: "paper",
+      },
+      {
+        src: swingFlowPoster,
+        video: swingFlow,
+        alt: "Side by side: my drive, filmed from behind on a driving range and looping, and the Birdie Club app on iPhone analyzing it: the four questions, the wait, a score of 72 out of 100 with three points to fix, and an open checkpoint that says in words what to fix.",
+        width: 2400,
+        height: 1500,
+        caption: "One real swing through the live app. I sped up the questions and cut the wait to two seconds",
         source: "production",
         span: "wide",
         tone: "paper",
