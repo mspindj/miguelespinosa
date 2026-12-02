@@ -3583,7 +3583,8 @@
   background: none;
   cursor: zoom-in;
 }
-.tb-work-zoom img {
+.tb-work-zoom img,
+.tb-work-zoom video {
   display: block;
   width: 100%;
   height: auto;
@@ -3703,6 +3704,13 @@
   display: block;
   width: 100%;
   height: auto;
+}
+.tb-work-lightbox video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 88vh;
+  object-fit: contain;
 }
 .tb-work-lightbox-close {
   position: sticky;

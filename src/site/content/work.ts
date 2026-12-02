@@ -4,6 +4,8 @@
 // the CV; nothing here is new. No em dashes.
 
 import bdsAppA from "@/assets/work/birdie/app-trio-a.webp";
+import swingFlow from "@/assets/work/birdie/swing-flow.mp4";
+import swingFlowPoster from "@/assets/work/birdie/swing-flow-poster.webp";
 import bdsAppB from "@/assets/work/birdie/app-trio-b.webp";
 import bdsCover from "@/assets/work/birdie/ds-cover.webp";
 import bdsColorDark from "@/assets/work/birdie/ds-color-dark.webp";
@@ -19,7 +21,9 @@ import djHome from "@/assets/work/playground/dj-desk-s0.webp";
 import djReleases from "@/assets/work/playground/dj-desk-s3.webp";
 import djMobile from "@/assets/work/playground/dj-mobile-trio.webp";
 import ntHome from "@/assets/work/playground/nt-desk-s0.webp";
-import ntSequencer from "@/assets/work/playground/nt-desk-s1.webp";
+import ntSequencer from "@/assets/work/playground/nt-sequencer-off.webp";
+import ntSequencerLoop from "@/assets/work/playground/nt-sequencer.mp4";
+import ntSequencerPoster from "@/assets/work/playground/nt-sequencer-poster.webp";
 import ntMobile from "@/assets/work/playground/nt-mobile-trio.webp";
 import ntOptions from "@/assets/work/playground/nt-options.webp";
 import tpCover from "@/assets/work/tp/tp-cover.webp";
@@ -71,6 +75,8 @@ export type Media = {
   span?: "wide" | "half";
   /** Dark UI reads better on ink. */
   tone?: "ink" | "paper";
+  /** Silent loop shown in place of the image; `src` is its poster. Plays only while motion is on. */
+  video?: string;
 };
 
 export type Metric = { value: string; label: string };
@@ -136,6 +142,17 @@ export const projects: Project[] = [
         width: 2489,
         height: 1733,
         caption: "Home, analysis result and an open checkpoint. The live app on iPhone, Dec 2026",
+        source: "production",
+        span: "wide",
+        tone: "paper",
+      },
+      {
+        src: swingFlowPoster,
+        video: swingFlow,
+        alt: "Side by side: my drive, filmed from behind on a driving range and looping, and the Birdie Club app on iPhone analyzing it: the four questions, the wait, a score of 72 out of 100 with three points to fix, and an open checkpoint that says in words what to fix.",
+        width: 2400,
+        height: 1500,
+        caption: "One real swing through the live app. I sped up the questions and cut the wait to two seconds",
         source: "production",
         span: "wide",
         tone: "paper",
@@ -401,12 +418,23 @@ export const projects: Project[] = [
       },
       {
         src: ntSequencer,
-        alt: "The 16-step sequencer on the Nowhere Traveler site, with rows for kick, hat, bass, melody and pad, and a tempo control.",
-        width: 2880,
-        height: 1800,
+        alt: "The 16-step sequencer on the Nowhere Traveler site with the sound off, with rows for kick, hat, bass, melody and pad, a tempo control and a Turn on button.",
+        width: 1408,
+        height: 1600,
         caption: "The sequencer: sound made in the browser, a new pattern on every visit",
         source: "production",
-        span: "wide",
+        span: "half",
+        tone: "ink",
+      },
+      {
+        src: ntSequencerPoster,
+        video: ntSequencerLoop,
+        alt: "Screen recording of the Nowhere Traveler sequencer with sound on: kick and hat steps light up on the beat, the bass comes in, and Mutate rewrites the pattern.",
+        width: 1408,
+        height: 1600,
+        caption: "Sound on: the layers come in one at a time, and Mutate rewrites the pattern",
+        source: "production",
+        span: "half",
         tone: "ink",
       },
       {

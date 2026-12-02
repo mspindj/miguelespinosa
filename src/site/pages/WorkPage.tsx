@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useMotion } from "../context";
 import { Link } from "react-router-dom";
 import { site } from "../content/site";
 import { earlier, readyProjects, ROLE_LABEL, SOURCE_LABEL, type Media, type Project } from "../content/work";
@@ -19,6 +20,41 @@ function useNoIndex() {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
+/** A silent loop that plays only while motion is on (status-bar switch and prefers-reduced-motion). */
+function Loop({ m, controls = false }: { m: Media; controls?: boolean }) {
+  const { animate } = useMotion();
+  const ref = useRef<HTMLVideoElement>(null);
+  const [inView, setInView] = useState(false);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v) return;
+    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { rootMargin: "200px 0px" });
+    io.observe(v);
+    return () => io.disconnect();
+  }, []);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v) return;
+    if (animate && inView) v.play().catch(() => {});
+    else v.pause();
+  }, [animate, inView]);
+  return (
+    <video
+      ref={ref}
+      src={m.video}
+      poster={m.src}
+      width={m.width}
+      height={m.height}
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      controls={controls}
+      aria-label={m.alt}
+    />
+  );
+}
+
 function Figure({ m, onOpen }: { m: Media; onOpen: (m: Media, el: HTMLElement) => void }) {
   return (
     <figure className="tb-work-fig" data-span={m.span ?? "wide"} data-tone={m.tone ?? "paper"}>
@@ -28,7 +64,11 @@ function Figure({ m, onOpen }: { m: Media; onOpen: (m: Media, el: HTMLElement) =
         onClick={(e) => onOpen(m, e.currentTarget)}
         aria-label={`Enlarge: ${m.caption}`}
       >
-        <img src={m.src} alt={m.alt} width={m.width} height={m.height} loading="lazy" decoding="async" />
+        {m.video ? (
+          <Loop m={m} />
+        ) : (
+          <img src={m.src} alt={m.alt} width={m.width} height={m.height} loading="lazy" decoding="async" />
+        )}
       </button>
       <figcaption>
         <span className="tb-work-src" data-source={m.source}>
@@ -244,7 +284,11 @@ export default function WorkPage() {
             <button type="button" className="tb-work-lightbox-close" onClick={() => dialogRef.current?.close()}>
               Close <span aria-hidden="true">×</span>
             </button>
-            <img src={open.src} alt={open.alt} width={open.width} height={open.height} />
+            {open.video ? (
+              <Loop m={open} controls />
+            ) : (
+              <img src={open.src} alt={open.alt} width={open.width} height={open.height} />
+            )}
             <p className="tb-work-lightbox-cap">
               <span className="tb-work-src" data-source={open.source}>
                 {SOURCE_LABEL[open.source]}
