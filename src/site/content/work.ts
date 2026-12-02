@@ -111,6 +111,7 @@ export const projects: Project[] = [
     problem:
       "The model's output is probabilistic and coaching is not. And the audience is golfers aged 40 to 60+, in the sun, often wearing a glove: a generic AI chat in a dark app with small type would fail them twice.",
     decisions: [
+      "Ran five moderated sessions with members against four written hypotheses. Three came back false or half true, and I put the AI coach on hold in favor of five cheaper fixes members asked for.",
       "Structured the AI analysis around the coach's own checkpoints, and every result says in words what to fix. The score never appears without that sentence.",
       "Rebuilt the design system from production code after three versions of it contradicted each other: one tokens file, dark and light modes, every text pair measured for contrast.",
       "Nothing a member taps is under 48 px, and no reading text is under 16 px. A ratchet in CI keeps the old sizes from coming back.",
@@ -124,7 +125,10 @@ export const projects: Project[] = [
     ],
     credits: "Design system documented in Figma in Dec 2026 from the code that shipped in Sep 2026.",
     record: { id: "DR-004", slug: "birdie-club" },
-    links: [{ label: "Figma library (password sent with my application)", href: "https://www.figma.com/design/TrnWi4J9un74Ck1VrTJ1Nx" }],
+    links: [
+      { label: "Research notes: five members, four hypotheses", href: "/insights/five-members-four-hypotheses" },
+      { label: "Figma library (password sent with my application)", href: "https://www.figma.com/design/TrnWi4J9un74Ck1VrTJ1Nx" },
+    ],
     media: [
       {
         src: bdsAppA,
@@ -528,6 +532,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lineru",
+    hidden: true,
     years: "2019 – 2020",
     title: "Zinobe / Lineru",
     org: "Zinobe",
@@ -663,6 +668,7 @@ export const projects: Project[] = [
 /** Roles with no visual work to show. Listed for range, never padded with images. */
 export const earlier = [
   { years: "2020 – 2022", org: "Globant", role: "Senior UX Designer / Technical Leader", note: "UX strategy for DIRECTV Latin America, web and connected TV. No visual work of mine to show." },
+  { years: "2019 – 2020", org: "Zinobe / Lineru", role: "Head of Product Design", note: "A government credit line for independent workers, launched in about three weeks in April 2020 on the existing Lineru platform.", record: { id: "DR-008", slug: "lineru" } },
   { years: "2013 – 2016", org: "Plasticolab / Leo Burnett Colombia", role: "UX / Information Architecture Lead", note: "UX and information architecture for regional and global brands." },
 ];
 

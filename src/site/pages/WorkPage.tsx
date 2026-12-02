@@ -166,7 +166,7 @@ export default function WorkPage() {
         crumb="Work"
         title="Selected work"
         titleLen={8}
-        lede="Ten years of product design: leading design teams from 2016, and designing and building with my own hands again since 2025. Each project says which one it was."
+        lede="Product design since 2013. Since 2025 I design and build products myself; from 2016 to 2025 I led the design teams behind banking, lending and a design system for 500,000+ people. Each project says which one it was."
       >
         <div className="tb-work-index">
           <dl className="tb-work-legend">
@@ -219,7 +219,17 @@ export default function WorkPage() {
               <span className="tb-work-earlier-org">
                 {e.org} · {e.role}
               </span>
-              <span className="tb-work-earlier-note">{e.note}</span>
+              <span className="tb-work-earlier-note">
+                {e.note}
+                {e.record && (
+                  <>
+                    {" "}
+                    <Link to={`/case-study/${e.record.slug}`} className="tb-inline-link">
+                      {e.record.id}
+                    </Link>
+                  </>
+                )}
+              </span>
             </li>
           ))}
         </ul>
