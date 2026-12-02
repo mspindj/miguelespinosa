@@ -33,6 +33,7 @@ import tatiLanding from "@/assets/work/tati/tati-landing.webp";
 import tatiEditor from "@/assets/work/tati/tati-editor.webp";
 import tatiTranslate from "@/assets/work/tati/tati-translate.webp";
 import tatiPricing from "@/assets/work/tati/tati-pricing.webp";
+import tatiSearch from "@/assets/work/tati/tati-search.webp";
 import lnCalc from "@/assets/work/lineru/lineru-calc.webp";
 import lnPlus from "@/assets/work/lineru/lineru-plus.webp";
 import bbPayHero from "@/assets/work/bbva/pay-hero.webp";
@@ -257,6 +258,16 @@ export const projects: Project[] = [
         width: 1920,
         height: 1394,
         caption: "Editor: sector and tone set before translating; every correction can go back to the corpus or the glossary",
+        source: "production",
+        span: "wide",
+        tone: "paper",
+      },
+      {
+        src: tatiSearch,
+        alt: "Tati search for due diligence: three results from the Tati base, translated as Debida diligencia del cliente in finance, Debida diligencia in legal, and kept as Due diligence in business.",
+        width: 1920,
+        height: 1124,
+        caption: "Search: the same term, a different translation in each sector, with its source",
         source: "production",
         span: "wide",
         tone: "paper",
